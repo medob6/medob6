@@ -27,25 +27,9 @@ I write clean, maintainable code and I approach every problem with the same mind
 | Area | Technologies |
 |------|-------------|
 | Backend | Python · Django · Node.js · Express.js · Go · C# · .NET |
-| Frontend | HTML · CSS · JavaScript · React |
 | Databases | MySQL · PostgreSQL · MongoDB |
 | Systems | C · C++ · Linux · Docker |
 | Tools | Git · GitHub · VS Code · DataGrip |
-
----
-
-### GitHub Stats
-
-<!-- <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=medob6&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=1800" alt="GitHub Stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medob6&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800&langs_count=10" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=medob6&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img src="https://badge.mediaplus.ma/greenbinary/mbousset" alt="42 Network Badge"/>
-</p>
 
 ---
 
