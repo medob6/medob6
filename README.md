@@ -1,54 +1,45 @@
-<h1 align="center">Mohamed Boussetta</h1>
-<p align="center">Full-Stack Developer &nbsp;·&nbsp; ALX Graduate &nbsp;·&nbsp; 1337 School (42 Network)</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=medob6&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
-  &nbsp;
-  <a href="https://www.linkedin.com/in/mohamed-boussetta-913609280/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:mohamedboussetta601@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail" alt="Email" />
-  </a>
-</p>
+# Mohamed Boussetta
 
----
+**Backend Software Engineer** · 1337 / 42 Network · ALX Backend Graduate
 
-### About
+**LinkedIn:** [Connect](https://www.linkedin.com/in/mohamed-boussetta-913609280/) &nbsp; **Email:** [Contact](mailto:mohamedboussetta601@gmail.com)
 
-Software Engineer with a strong foundation built across multiple rigorous programmes — **ENSA Safi** (National School of Applied Sciences), the **ALX Backend Engineering Programme**, and **1337 School** (part of the global 42 Network — one of the most selective engineering schools in The world).
+## About
 
-At ENSA, I studied core engineering and computer science fundamentals. At ALX, I designed and shipped a fully functional e-commerce platform using Python, Django, and MySQL. At 1337, I deepened my software engineering skills through low-level programming in C and C++, algorithms, memory management, Unix systems, Docker, and network engineering. I am currently completing the final project of the 1337 Common Core.
+I am a backend-focused software engineer studying at **1337 Coding School (42 Network)**, with experience building APIs, authentication and authorization flows, payment integrations, real-time features, and database-backed applications.
 
-I write clean, maintainable code and I approach every problem with the same mindset: understand it deeply, break it down, and ship something that works.
+My current work is centered on **C# / ASP.NET Core / Entity Framework Core**, while my earlier backend experience includes **Python / Django REST Framework**. The 42 curriculum has also given me strong foundations in **C/C++, algorithms, data structures, Unix systems, networking, processes, and concurrency**.
 
-### Stack
+I am especially interested in reliable backend systems and, as a next learning direction, the integration of **AI/LLM-powered services** into backend applications.
+
+## Selected work
+
+### [ft_transcendence](https://github.com/meslakiam/ft_transcendence) — Backend Developer
+Five-person 42 team project built with ASP.NET Core, EF Core, SQL Server, Redis, SignalR, Stripe, Angular, and Docker.
+
+My backend contributions include authentication and authorization, Google OAuth, seller/order APIs, Stripe payment and webhook flows, refunds, real-time SignalR features, online presence, and backend reliability fixes involving idempotency, transactions, and event deduplication.
+
+### [Webserv](https://github.com/medob6/WebServer) — HTTP/1.1 Server in C++98
+Implemented as a 42 team project using non-blocking Unix sockets and a poll-based event loop, with HTTP parsing, routing, uploads, virtual hosts, and CGI process handling.
+
+### [E-Commerce REST API](https://github.com/medob6/E-commerce-Product-API) — ALX Backend Capstone
+Django REST Framework API covering products, categories, orders, reviews, and users with JWT authentication, relational models, filtering, and protected endpoints.
+
+## Tech
 
 | Area | Technologies |
-|------|-------------|
-| Backend | Python · Django · Node.js · Express.js · Go · C# · .NET |
-| Databases | MySQL · PostgreSQL · MongoDB |
-| Systems | C · C++ · Linux · Docker |
-| Tools | Git · GitHub · VS Code · DataGrip |
+| --- | --- |
+| Backend | C# · ASP.NET Core · Entity Framework Core · Python · Django REST Framework · Go |
+| Data | SQL Server · PostgreSQL · MySQL · Redis · SQL |
+| Systems | C · C++ · Linux/Unix · HTTP · Networking · Concurrent programming |
+| Tools | Git · GitHub · Docker Compose · Postman · VS Code |
+
+## Current direction
+
+- Deepening backend engineering and system-design fundamentals
+- Building production-style APIs and integrations
+- Learning AI engineering and LLM-backed service integration without presenting it as existing professional experience
 
 ---
 
-### Connect
-
-<p>
-  <a href="https://www.linkedin.com/in/mohamed-boussetta-913609280/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="36" height="36"/>
-  </a>
-  &nbsp;
-  <a href="https://x.com/Mohamed30155499" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="X" width="36" height="36"/>
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/bousta8052/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" width="36" height="36"/>
-  </a>
-</p>
-
----
-
-> "The 1337 curriculum taught me that the fundamentals never go out of style. Build on them long enough and everything else becomes learnable."
+[GitHub](https://github.com/medob6) · [LinkedIn](https://www.linkedin.com/in/mohamed-boussetta-913609280/)
