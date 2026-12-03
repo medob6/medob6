@@ -1,6 +1,6 @@
 # Mohamed Boussetta
 
-**Backend Software Engineer** · 1337 / 42 Network · ALX Backend Graduate
+**Software Engineer** · 1337 / 42 Network · ALX Backend Graduate
 
 **LinkedIn:** [Connect](https://www.linkedin.com/in/mohamed-boussetta-913609280/) &nbsp; **Email:** [Contact](mailto:mohamedboussetta601@gmail.com)
 
