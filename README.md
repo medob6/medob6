@@ -6,7 +6,7 @@
 
 ## About
 
-I am a backend-focused software engineer studying at **1337 Coding School (42 Network)**, with experience building APIs, authentication and authorization flows, payment integrations, real-time features, and database-backed applications.
+I am a software engineer studying at **1337 Coding School (42 Network)**, with experience building APIs, authentication and authorization flows, payment integrations, real-time features, and database-backed applications.
 
 My current work is centered on **C# / ASP.NET Core / Entity Framework Core**, while my earlier backend experience includes **Python / Django REST Framework**. The 42 curriculum has also given me strong foundations in **C/C++, algorithms, data structures, Unix systems, networking, processes, and concurrency**.
 
