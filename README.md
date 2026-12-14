@@ -12,7 +12,7 @@ My background combines project-based engineering at **1337 Coding School (42 Net
 
 ## Selected work
 
-### SouqCraft — Marketplace engineering
+### ft_transandence/SouqCraft — Marketplace engineering
 
 **C# · ASP.NET Core · Entity Framework Core · SQL Server · Redis · SignalR · Stripe**
 
