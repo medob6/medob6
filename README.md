@@ -1,65 +1,79 @@
-# Mohamed Boussetta
-
-**Software Engineer · Backend Engineering & Systems Programming**
-
-I enjoy building software and understanding the systems that make it work — from Unix processes and network protocols to APIs, databases, and application architecture.
-
-My background combines project-based engineering at **1337 Coding School (42 Network)** with the **ALX Back-End Web Development** program.
-
-[LinkedIn](https://www.linkedin.com/in/mohamed-boussetta-913609280/) · [SouqCraft demo](https://souqcraft.app/) · [Foundry Commerce demo](https://foundry.boussetta.me/)
+<h1 align="center">Mohamed Boussetta</h1>
+<p align="center"><strong>Software Engineer · Backend &amp; Systems Engineering</strong></p>
+<p align="center">From low-level systems to reliable backend applications.</p>
+<p align="center">
+  <a href="https://boussetta.me/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mohamed-boussetta-913609280/">LinkedIn</a>
+</p>
 
 ---
 
-## Selected work
+## 01 / About me
 
-### ft_transendence/SouqCraft — Marketplace engineering
+My background combines systems programming at **1337 Coding School (42 Network)** with backend development through **ALX**.
 
-**C# · ASP.NET Core · Entity Framework Core · SQL Server · Redis · SignalR · Stripe**
+I'm interested in what happens beneath the abstractions: how servers handle connections, how databases maintain consistency, and how applications remain reliable when things go wrong.
 
-A marketplace developed by a five-person 42 team, with multi-seller orders, seller operations, payments, and real-time updates.
+## 02 / Featured engineering projects
 
-My backend contributions include:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Identity, Google OAuth, role-based authorization, and account management.
-- Seller and order APIs, payment and refund flows, and Stripe webhook processing.
-- SignalR events and reliability improvements involving payment retries, idempotency, and event deduplication.
+### SouqCraft
 
-[Explore the live team demo](https://souqcraft.app/)
+Multi-seller marketplace built by a five-person 42 team.
 
-### Foundry Commerce — From API to deployed application
+My backend work focuses on identity and Google OAuth, role-based authorization, seller and order APIs, Stripe payments and refunds, and real-time SignalR events.
 
-**Python · Django REST Framework · PostgreSQL · Docker · GitHub Actions**
+**Engineering focus:** idempotency, webhook deduplication and reliable payment workflows.
 
-My ALX backend capstone, revisited as a demo commerce application with a session-based shopping bag, JWT-authenticated API, transactional checkout, and inventory management. The project includes automated tests and a cloud deployment workflow.
+`ASP.NET Core` `EF Core` `SQL Server` `Redis` `Stripe` `SignalR`
 
-[Source code](https://github.com/medob6/foundry-commerce) · [Live storefront](https://foundry.boussetta.me/) · [API documentation](https://foundry.boussetta.me/api/docs/)
+[Live team demo](https://souqcraft.app/)
 
-### Systems engineering
+</td>
+<td width="50%" valign="top">
+
+### Foundry Commerce
+
+My ALX backend capstone, revisited as a deployed commerce application.
+
+JWT-authenticated REST API, session-based shopping bag, transactional checkout, inventory management, automated testing and cloud deployment.
+
+**Engineering focus:** data consistency and end-to-end application delivery.
+
+`Python` `Django REST Framework` `PostgreSQL` `Docker` `GitHub Actions`
+
+[Source](https://github.com/medob6/foundry-commerce) · [Storefront](https://foundry.boussetta.me/) · [API docs](https://foundry.boussetta.me/api/docs/)
+
+</td>
+</tr>
+</table>
+
+## 03 / Closer to the machine
 
 | Project | Engineering focus |
 | :--- | :--- |
-| [Webserv](https://github.com/medob6/WebServer) | C++98 HTTP/1.1 server, non-blocking sockets, `poll()`, virtual hosts, routing, and CGI. Co-developed with two teammates; my contributions include configuration parsing and routing. |
-| [Minishell](https://github.com/medob6/Minishell) | Unix shell in C, with parsing, process execution, pipelines, redirections, and expansions. Co-developed with a teammate. |
-| [Inception](https://github.com/medob6/Inception) | Docker Compose infrastructure with Nginx, WordPress, MariaDB, TLS, mounted secrets, and persistent storage. |
-| [Philosophers](https://github.com/medob6/philosophers) | Concurrency exercises in C using threads, mutexes, processes, and semaphores. |
+| [Webserv](https://github.com/medob6/WebServer) | HTTP/1.1 server in C++98 — non-blocking sockets, `poll()`, configuration parsing, routing and CGI. Team project. |
+| [Minishell](https://github.com/medob6/Minishell) | Unix shell in C — parsing, processes, pipelines and redirections. Team project. |
+| [Inception](https://github.com/medob6/Inception) | Containerized infrastructure — Nginx, WordPress, MariaDB, TLS and persistent storage. |
+| [Philosophers](https://github.com/medob6/philosophers) | Concurrency and synchronization — threads, mutexes, processes and semaphores. |
+
+## 04 / Engineering toolkit
+
+![C#](https://img.shields.io/badge/C%23-24292f?style=flat-square) ![Python](https://img.shields.io/badge/Python-24292f?style=flat-square) ![C](https://img.shields.io/badge/C-24292f?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-24292f?style=flat-square)
+
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-24292f?style=flat-square) ![EF Core](https://img.shields.io/badge/EF_Core-24292f?style=flat-square) ![Django](https://img.shields.io/badge/Django-24292f?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST_APIs-24292f?style=flat-square)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL_Server-24292f?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-24292f?style=flat-square)
+
+![Linux](https://img.shields.io/badge/Linux-24292f?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-24292f?style=flat-square) ![Git](https://img.shields.io/badge/Git-24292f?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292f?style=flat-square)
+
+## 05 / Current direction
+
+Software architecture · Distributed systems · AI engineering
 
 ---
 
-## Technical foundations
-
-| Area | Technologies & concepts |
-| :--- | :--- |
-| Languages | C#, Python, C, C++ |
-| Backend | ASP.NET Core, EF Core, Django, Django REST Framework, REST APIs |
-| Data | PostgreSQL, SQL Server, Redis, SQL, transactions |
-| Systems | Linux, Unix, networking, HTTP, processes, concurrency |
-| Infrastructure | Docker, Docker Compose, Git, GitHub Actions |
-| Integrations | OAuth 2.0, Stripe, SignalR |
-
-## What I'm exploring
-
-I value simplicity, reliability, and understanding the fundamentals before adding complexity. My current learning interests are software architecture, distributed systems, and AI engineering.
-
----
-
-**Connect:** [LinkedIn](https://www.linkedin.com/in/mohamed-boussetta-913609280/)
+<p align="center"><em>Understand the fundamentals. Design with intention. Build for reliability.</em></p>
