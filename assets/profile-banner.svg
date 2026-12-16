@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+<title id="title">Mohamed Boussetta — Software Engineer</title>
+<desc id="desc">Navy and teal developer banner with an abstract system architecture diagram.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1527"/><stop offset="1" stop-color="#142f43"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ba6bf" stroke-opacity=".12"/></pattern>
+<linearGradient id="accent"><stop stop-color="#50d9b7"/><stop offset="1" stop-color="#67aefb"/></linearGradient>
+</defs>
+<rect width="1280" height="320" rx="12" fill="url(#bg)"/>
+<path d="M690 0H1280V320H690Z" fill="url(#grid)"/>
+<rect x="56" y="60" width="46" height="4" rx="2" fill="url(#accent)"/>
+<text x="56" y="98" font-family="monospace" font-size="18" letter-spacing="3" fill="#79dfca">SOFTWARE ENGINEERING</text>
+<text x="53" y="164" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" fill="#f3f7fb">Mohamed Boussetta</text>
+<text x="57" y="204" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#c0cedd">Backend development · Systems programming</text>
+<text x="57" y="266" font-family="monospace" font-size="17" fill="#91b8cc">1337 / 42 Network  ·  ALX</text>
+<g stroke="#72d5c8" stroke-width="2" fill="none" opacity=".8">
+<path d="M853 81H920V160H966 M853 239H920V160 M1051 160H1100V81H1150 M1100 160V239H1150"/>
+<path d="M920 160H966"/>
+</g>
+<g fill="#172f45" stroke="#4b8999" stroke-width="1.5">
+<rect x="765" y="52" width="88" height="58" rx="8"/><rect x="765" y="210" width="88" height="58" rx="8"/>
+<rect x="966" y="117" width="85" height="86" rx="10"/>
+<rect x="1150" y="52" width="74" height="58" rx="8"/><rect x="1150" y="210" width="74" height="58" rx="8"/>
+</g>
+<g stroke="#91e6d3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M798 72l-8 9 8 9m22-18 8 9-8 9m-7-21-8 24"/>
+<path d="M787 229h43v20h-43zm8 7 6 4-6 4m12 0h12"/>
+<rect x="987" y="139" width="43" height="16" rx="3"/><rect x="987" y="166" width="43" height="16" rx="3"/><path d="M993 147h2m-2 27h2m8-27h18m-18 27h18"/>
+<ellipse cx="1187" cy="72" rx="18" ry="7"/><path d="M1169 72v17c0 10 36 10 36 0V72m-36 8c0 10 36 10 36 0"/>
+<path d="M1172 240h9l6-12 7 24 5-12h5"/>
+</g>
+<g fill="#79dfca"><circle cx="920" cy="160" r="4"/><circle cx="1100" cy="160" r="4"/></g>
+</svg>
