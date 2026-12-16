@@ -99,14 +99,6 @@ My ALX backend capstone, revisited as a deployed commerce application with a JWT
 
 ---
 
-### 🎓 42 Network
-
-<p align="center">
-  <img src="https://badge.mediaplus.ma/greenbinary/mbousset" alt="42 Network progress badge"/>
-</p>
-
----
-
 <p align="center">
   <a href="https://boussetta.me/">Portfolio</a> · <a href="https://www.linkedin.com/in/mohamed-boussetta-913609280/">LinkedIn</a>
 </p>
