@@ -32,7 +32,7 @@ I also worked on payment reliability: retries, idempotency, transactional workfl
 
 **Stack:** C# · ASP.NET Core · EF Core · SQL Server · Redis · SignalR · Stripe
 
-[Source code](https://github.com/meslakiam/ft_transcendence) · [Live team demo](https://souqcraft.app/)
+[My contributions](https://github.com/medob6/ft_transcendence/blob/main/docs/SouqCraft_mbousset_README.md) · [Source code](https://github.com/meslakiam/ft_transcendence) · [Live team demo](https://souqcraft.app/)
 
 #### [Foundry Commerce](https://foundry.boussetta.me/) — Commerce Application
 
