@@ -93,9 +93,13 @@ Currently, I'm exploring **distributed systems, software architecture and AI eng
 
 <h2 align="center">📈 Activity Graph</h2>
 
+<!-- activity-graph:start -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=medob6&amp;hide_border=true&amp;area=true&amp;theme=github-light"/>
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=medob6&amp;hide_border=true&amp;area=true&amp;theme=github-compact" alt="Contribution activity graph"/>
   </picture>
 </p>
+<!-- activity-graph:end -->
+
+<p align="center"><sub>Hover over a day to see its count, or click it to see what I worked on.</sub></p>
