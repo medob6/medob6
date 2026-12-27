@@ -121,7 +121,8 @@ def write_log(days, work):
     for date, count in reversed(days):
         lines += ["", f"## {heading(date)}", "", f"**{plural(count, 'contribution')}**"]
         items = sorted(work[date].items(), key=lambda item: -item[1])
-        if items:
+        rest = count - sum(work[date].values())
+        if items or rest > 0:
             lines.append("")
         for (kind, repo), number in items:
             url = f"https://github.com/{repo}"
@@ -132,9 +133,8 @@ def write_log(days, work):
                         "review": f"is:pr reviewed-by:{USER} updated"}[kind]
                 link = f"{url}/issues?q=" + urllib.parse.quote(f"{word}:{date}")
             lines.append(f"- [{plural(number, kind)}]({link}) in [{repo}]({url})")
-        rest = count - sum(work[date].values())
-        if rest > 0 and items:
-            lines.append(f"- {rest} more that GitHub does not itemize")
+        if rest > 0:
+            lines.append(f"- {rest}{' more' if items else ''} in private repositories or not itemized by GitHub")
     (ROOT / "ACTIVITY.md").write_text("\n".join(lines) + "\n")
 
 
