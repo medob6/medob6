@@ -30,6 +30,8 @@ What [medob6](https://github.com/medob6) worked on over the last 31 days. Update
 
 **1 contribution**
 
+- 1 in private repositories or not itemized by GitHub
+
 ## Sunday, December 20
 
 **No contributions**
@@ -51,7 +53,7 @@ What [medob6](https://github.com/medob6) worked on over the last 31 days. Update
 **19 contributions**
 
 - [4 commits](https://github.com/medob6/medob6/commits?author=medob6&since=2026-12-16&until=2026-12-16) in [medob6/medob6](https://github.com/medob6/medob6)
-- 15 more that GitHub does not itemize
+- 15 more in private repositories or not itemized by GitHub
 
 ## Tuesday, December 15
 
@@ -62,11 +64,13 @@ What [medob6](https://github.com/medob6) worked on over the last 31 days. Update
 **27 contributions**
 
 - [2 commits](https://github.com/medob6/medob6/commits?author=medob6&since=2026-12-14&until=2026-12-14) in [medob6/medob6](https://github.com/medob6/medob6)
-- 25 more that GitHub does not itemize
+- 25 more in private repositories or not itemized by GitHub
 
 ## Sunday, December 13
 
 **10 contributions**
+
+- 10 in private repositories or not itemized by GitHub
 
 ## Saturday, December 12
 
@@ -85,7 +89,7 @@ What [medob6](https://github.com/medob6) worked on over the last 31 days. Update
 - [1 pull request](https://github.com/medob6/Intro_to_DB/issues?q=is%3Apr%20author%3Amedob6%20created%3A2026-12-12) in [medob6/Intro_to_DB](https://github.com/medob6/Intro_to_DB)
 - [1 pull request](https://github.com/medob6/E-commerc_web-site/issues?q=is%3Apr%20author%3Amedob6%20created%3A2026-12-12) in [medob6/E-commerc_web-site](https://github.com/medob6/E-commerc_web-site)
 - [1 review](https://github.com/medob6/Inception/issues?q=is%3Apr%20reviewed-by%3Amedob6%20updated%3A2026-12-12) in [medob6/Inception](https://github.com/medob6/Inception)
-- 2 more that GitHub does not itemize
+- 2 more in private repositories or not itemized by GitHub
 
 ## Friday, December 11
 
@@ -103,7 +107,7 @@ What [medob6](https://github.com/medob6) worked on over the last 31 days. Update
 - [1 pull request](https://github.com/medob6/Minishell/issues?q=is%3Apr%20author%3Amedob6%20created%3A2026-12-11) in [medob6/Minishell](https://github.com/medob6/Minishell)
 - [1 pull request](https://github.com/medob6/WebServer/issues?q=is%3Apr%20author%3Amedob6%20created%3A2026-12-11) in [medob6/WebServer](https://github.com/medob6/WebServer)
 - [1 pull request](https://github.com/medob6/medob6/issues?q=is%3Apr%20author%3Amedob6%20created%3A2026-12-11) in [medob6/medob6](https://github.com/medob6/medob6)
-- 9 more that GitHub does not itemize
+- 9 more in private repositories or not itemized by GitHub
 
 ## Thursday, December 10
 
@@ -127,6 +131,8 @@ What [medob6](https://github.com/medob6) worked on over the last 31 days. Update
 
 **8 contributions**
 
+- 8 in private repositories or not itemized by GitHub
+
 ## Sunday, December 6
 
 **18 contributions**
@@ -138,7 +144,7 @@ What [medob6](https://github.com/medob6) worked on over the last 31 days. Update
 - [2 pull requests](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Apr%20author%3Amedob6%20created%3A2026-12-06) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
 - [1 commit](https://github.com/medob6/medob6/commits?author=medob6&since=2026-12-06&until=2026-12-06) in [medob6/medob6](https://github.com/medob6/medob6)
 - [1 review](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Apr%20reviewed-by%3Amedob6%20updated%3A2026-12-06) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
-- 5 more that GitHub does not itemize
+- 5 more in private repositories or not itemized by GitHub
 
 ## Saturday, December 5
 
@@ -168,7 +174,7 @@ What [medob6](https://github.com/medob6) worked on over the last 31 days. Update
 - [1 commit](https://github.com/medob6/pokdexcli/commits?author=medob6&since=2026-12-02&until=2026-12-02) in [medob6/pokdexcli](https://github.com/medob6/pokdexcli)
 - [1 commit](https://github.com/medob6/cube3D/commits?author=medob6&since=2026-12-02&until=2026-12-02) in [medob6/cube3D](https://github.com/medob6/cube3D)
 - [1 issue](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Aissue%20author%3Amedob6%20created%3A2026-12-02) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
-- 5 more that GitHub does not itemize
+- 5 more in private repositories or not itemized by GitHub
 
 ## Tuesday, December 1
 
