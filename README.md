@@ -1,48 +1,48 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Mohamed Boussetta — Software Engineer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hands-light.png"/>
+    <img src="./assets/hands-dark.png" alt="Two dotted hands reaching toward each other through a small window" width="100%"/>
+  </picture>
 </p>
 
 <h1 align="center">Hi 👋, I'm Mohamed Boussetta</h1>
-<h3 align="center">Software Engineer from Morocco 🇲🇦</h3>
+
+<h3 align="center">Backend Developer</h3>
 
 <p align="center">
-  <a href="https://boussetta.me/"><img src="https://img.shields.io/badge/Portfolio-0d766e?style=for-the-badge" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/mohamed-boussetta-913609280/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=medob6&label=Profile%20views&color=0d766e&style=for-the-badge" alt="Profile views"/>
+  <img src="./assets/typing.svg" alt="C#, ASP.NET Core, Python, Django, SQL Server, PostgreSQL, Redis, C and C++"/>
 </p>
 
-### 👨‍💻 About Me
+<p align="center">Building reliable backend systems, from Unix sockets to APIs, databases and payments.</p>
 
-I'm a software engineer with a background in backend development and low-level systems programming. I enjoy understanding how software works beyond the framework — from Unix sockets and processes to APIs, databases and reliable application workflows.
+<h2 align="center">🚀 About Me</h2>
 
-- 🎓 **1337 Coding School (42 Network)** and **ALX Back-End Web Development**.
-- 💻 Building backend applications with C#, ASP.NET Core, Python and Django.
-- ⚙️ Interested in networking, concurrency, system design and data consistency.
-- 🌱 Currently exploring distributed systems, software architecture and AI engineering.
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/astronaut-light.png"/>
+    <img src="./assets/astronaut-dark.png" alt="Dotted astronaut" width="38%" align="right"/>
+  </picture>
+</p>
 
----
+I'm **Mohamed**, a software engineer from Morocco 🇲🇦 focused on backend development, with a background in low-level systems programming.
 
-### 🚀 Featured Projects
+I trained at **1337 Coding School (42 Network)** and in **ALX Back-End Web Development**.
 
-#### [SouqCraft](https://souqcraft.app/) — Multi-seller Marketplace
+I build backend applications with **C#, ASP.NET Core, Python and Django**, and I enjoy understanding how software works beyond the framework: networking, concurrency and data consistency.
 
-A full-stack marketplace developed by a five-person 42 team. I worked on the backend architecture, identity and Google OAuth, role-based authorization, seller and order APIs, Stripe payments and refunds, and real-time updates with SignalR.
+Currently, I'm exploring **distributed systems, software architecture and AI engineering**.
 
-I also worked on payment reliability: retries, idempotency, transactional workflows and webhook deduplication.
+<br clear="both"/>
 
-**Stack:** C# · ASP.NET Core · EF Core · SQL Server · Redis · SignalR · Stripe
+<h2 align="center">📦 Featured Projects</h2>
 
-[My contributions](https://github.com/medob6/ft_transcendence/blob/main/docs/SouqCraft_mbousset_README.md) · [Source code](https://github.com/meslakiam/ft_transcendence) · [Live team demo](https://souqcraft.app/)
+**[SouqCraft](https://souqcraft.app/)** · Multi-seller marketplace built by a five-person 42 team. I worked on the backend architecture, Google OAuth and roles, seller and order APIs, real-time updates, and Stripe payments with retries, idempotency and webhook deduplication.<br/>
+**Stack:** C# · ASP.NET Core · EF Core · SQL Server · Redis · SignalR · Stripe<br/>
+[My contributions](https://github.com/medob6/ft_transcendence/blob/main/docs/SouqCraft_mbousset_README.md) · [Source code](https://github.com/meslakiam/ft_transcendence) · [Live demo](https://souqcraft.app/)
 
-#### [Foundry Commerce](https://foundry.boussetta.me/) — Commerce Application
-
-My ALX backend capstone, revisited as a deployed commerce application with a JWT-authenticated REST API, session-based shopping bag, transactional checkout, inventory management, automated testing and a cloud deployment workflow.
-
-**Stack:** Python · Django REST Framework · PostgreSQL · Docker · GitHub Actions
-
-[Source code](https://github.com/medob6/foundry-commerce) · [Live storefront](https://foundry.boussetta.me/) · [API documentation](https://foundry.boussetta.me/api/docs/)
-
-#### Systems Programming
+**[Foundry Commerce](https://foundry.boussetta.me/)** · My ALX backend capstone, now a deployed commerce application with a JWT-authenticated REST API, transactional checkout, inventory management and automated tests.<br/>
+**Stack:** Python · Django REST Framework · PostgreSQL · Docker · GitHub Actions<br/>
+[Source code](https://github.com/medob6/foundry-commerce) · [Live storefront](https://foundry.boussetta.me/) · [API docs](https://foundry.boussetta.me/api/docs/)
 
 | Project | What I worked with |
 | :--- | :--- |
@@ -51,54 +51,51 @@ My ALX backend capstone, revisited as a deployed commerce application with a JWT
 | [Inception](https://github.com/medob6/Inception) | Docker Compose, Nginx, WordPress, MariaDB, TLS and persistent storage. |
 | [Philosophers](https://github.com/medob6/philosophers) | Threads, mutexes, processes and semaphores in C. |
 
----
-
-### 🛠️ Languages & Tools
-
-**Languages**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" alt="Go" width="42" height="42"/>
-</p>
-
-**Backend & Databases**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" width="42" height="42"/>
-</p>
-
-**Infrastructure & Development**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" alt="Nginx" width="42" height="42"/>
-</p>
-
----
-
-### 📊 GitHub Activity
+<h2 align="center">🤝 Connect</h2>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=medob6&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;cache_seconds=1800" alt="GitHub statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medob6&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8" alt="Most-used repository languages"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=medob6&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak"/>
+  <a href="https://boussetta.me/"><img src="./assets/icons/portfolio.svg" alt="Portfolio" title="Portfolio" width="46" height="46"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/mohamed-boussetta-913609280/"><img src="./assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="46" height="46"/></a>&nbsp;
+  <a href="https://github.com/medob6"><img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="46" height="46"/></a>
 </p>
 
----
+<h2 align="center">💻 Tech Stack</h2>
 
 <p align="center">
-  <a href="https://boussetta.me/">Portfolio</a> · <a href="https://www.linkedin.com/in/mohamed-boussetta-913609280/">LinkedIn</a>
+  <img src="./assets/icons/csharp.svg" alt="C#" title="C#" width="46" height="46"/>
+  <img src="./assets/icons/dotnet.svg" alt="ASP.NET Core" title="ASP.NET Core" width="46" height="46"/>
+  <img src="./assets/icons/python.svg" alt="Python" title="Python" width="46" height="46"/>
+  <img src="./assets/icons/django.svg" alt="Django" title="Django" width="46" height="46"/>
+  <img src="./assets/icons/c.svg" alt="C" title="C" width="46" height="46"/>
+  <img src="./assets/icons/cpp.svg" alt="C++" title="C++" width="46" height="46"/>
+  <img src="./assets/icons/go.svg" alt="Go" title="Go" width="46" height="46"/>
+  <img src="./assets/icons/sqlserver.svg" alt="SQL Server" title="SQL Server" width="46" height="46"/>
+  <img src="./assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="46" height="46"/>
+  <img src="./assets/icons/redis.svg" alt="Redis" title="Redis" width="46" height="46"/>
+</p>
+
+<p align="center">
+  <img src="./assets/icons/docker.svg" alt="Docker" title="Docker" width="46" height="46"/>
+  <img src="./assets/icons/nginx.svg" alt="Nginx" title="Nginx" width="46" height="46"/>
+  <img src="./assets/icons/linux.svg" alt="Linux" title="Linux" width="46" height="46"/>
+  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="46" height="46"/>
+  <img src="./assets/icons/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="46" height="46"/>
+</p>
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=medob6&amp;hide_border=true&amp;theme=default"/>
+    <img src="https://streak-stats.demolab.com?user=medob6&amp;hide_border=true&amp;theme=github-dark-blue" alt="GitHub contribution streak"/>
+  </picture>
+</p>
+
+<h2 align="center">📈 Activity Graph</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=medob6&amp;hide_border=true&amp;area=true&amp;theme=github-light"/>
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=medob6&amp;hide_border=true&amp;area=true&amp;theme=github-compact" alt="Contribution activity graph"/>
+  </picture>
 </p>
