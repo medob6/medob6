@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./assets/hands-light.png"/>
-    <img src="./assets/hands-dark.png" alt="Two dotted hands reaching toward each other through a small window" width="100%"/>
+    <img src="./assets/hands-dark.png" alt="Two pixel-art hands reaching toward each other through a small window" width="100%"/>
   </picture>
 </p>
 
