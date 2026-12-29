@@ -2,6 +2,10 @@
 
 What [medob6](https://github.com/medob6) worked on over the last 31 days. Updated once a day from GitHub.
 
+## Tuesday, December 29
+
+**No contributions**
+
 ## Monday, December 28
 
 **No contributions**
@@ -204,12 +208,3 @@ What [medob6](https://github.com/medob6) worked on over the last 31 days. Update
 - [11 commits](https://github.com/meslakiam/ft_transcendence/commits?author=medob6&since=2026-11-29&until=2026-11-29) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
 - [6 pull requests](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Apr%20author%3Amedob6%20created%3A2026-11-29) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
 - [1 issue](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Aissue%20author%3Amedob6%20created%3A2026-11-29) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
-
-## Saturday, November 28
-
-**40 contributions**
-
-- [12 commits](https://github.com/ma1loc/full-stack-marketplace-web-app/commits?author=medob6&since=2026-11-28&until=2026-11-28) in [ma1loc/full-stack-marketplace-web-app](https://github.com/ma1loc/full-stack-marketplace-web-app)
-- [12 commits](https://github.com/medob6/ft_transcendence/commits?author=medob6&since=2026-11-28&until=2026-11-28) in [medob6/ft_transcendence](https://github.com/medob6/ft_transcendence)
-- [12 commits](https://github.com/meslakiam/ft_transcendence/commits?author=medob6&since=2026-11-28&until=2026-11-28) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
-- [4 pull requests](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Apr%20author%3Amedob6%20created%3A2026-11-28) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
