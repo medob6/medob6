@@ -2,6 +2,10 @@
 
 What [medob6](https://github.com/medob6) worked on over the last 31 days. Updated once a day from GitHub.
 
+## Thursday, December 31
+
+**No contributions**
+
 ## Wednesday, December 30
 
 **No contributions**
@@ -198,7 +202,3 @@ What [medob6](https://github.com/medob6) worked on over the last 31 days. Update
 - [2 issues](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Aissue%20author%3Amedob6%20created%3A2026-12-01) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
 - [1 pull request](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Apr%20author%3Amedob6%20created%3A2026-12-01) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
 - [1 review](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Apr%20reviewed-by%3Amedob6%20updated%3A2026-12-01) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
-
-## Monday, November 30
-
-**No contributions**
