@@ -2,6 +2,10 @@
 
 What [medob6](https://github.com/medob6) worked on over the last 31 days. Updated once a day from GitHub.
 
+## Saturday, January 2
+
+**No contributions**
+
 ## Friday, January 1
 
 **No contributions**
@@ -184,14 +188,3 @@ What [medob6](https://github.com/medob6) worked on over the last 31 days. Update
 - [2 pull requests](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Apr%20author%3Amedob6%20created%3A2026-12-03) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
 - [1 commit](https://github.com/medob6/medob6/commits?author=medob6&since=2026-12-03&until=2026-12-03) in [medob6/medob6](https://github.com/medob6/medob6)
 - [1 review](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Apr%20reviewed-by%3Amedob6%20updated%3A2026-12-03) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
-
-## Wednesday, December 2
-
-**13 contributions**
-
-- [3 commits](https://github.com/medob6/foundry-commerce/commits?author=medob6&since=2026-12-02&until=2026-12-02) in [medob6/foundry-commerce](https://github.com/medob6/foundry-commerce)
-- [2 commits](https://github.com/medob6/medob6/commits?author=medob6&since=2026-12-02&until=2026-12-02) in [medob6/medob6](https://github.com/medob6/medob6)
-- [1 commit](https://github.com/medob6/pokdexcli/commits?author=medob6&since=2026-12-02&until=2026-12-02) in [medob6/pokdexcli](https://github.com/medob6/pokdexcli)
-- [1 commit](https://github.com/medob6/cube3D/commits?author=medob6&since=2026-12-02&until=2026-12-02) in [medob6/cube3D](https://github.com/medob6/cube3D)
-- [1 issue](https://github.com/meslakiam/ft_transcendence/issues?q=is%3Aissue%20author%3Amedob6%20created%3A2026-12-02) in [meslakiam/ft_transcendence](https://github.com/meslakiam/ft_transcendence)
-- 5 more in private repositories or not itemized by GitHub
